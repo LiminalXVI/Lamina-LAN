@@ -35,7 +35,7 @@ Bug reports and pull requests are welcome. Include the client version, server ve
 
 ## License
 
-[License name]
+MIT LICENSE
 
 ## Disclaimer
 
